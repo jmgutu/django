@@ -192,3 +192,10 @@ def resolve_url(to, *args, **kwargs):
 
     # Finally, fall back and assume it's a URL
     return to
+
+
+def make_toast():
+    """
+    Returns 'toast' as a test contribution to the development version of django
+    """
+    return "toast"
